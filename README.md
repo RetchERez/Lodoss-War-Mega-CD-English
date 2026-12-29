@@ -61,3 +61,7 @@ The subtitles were made from the Japanese voices with speech recognition, so sma
 Unofficial fan translation, not affiliated with the rights holders. No game data included; you need your own disc.
 
 *AI-Directed by Retch
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
