@@ -6,7 +6,11 @@ A full English translation of *Record of Lodoss War: Eiyuu Sensou* (Sega Mega-CD
 
 By Retch*
 
-**[Download v1.0](https://github.com/RetchERez/Lodoss-War-Mega-CD-English/releases/tag/v1.0)**
+**[Download v1.1](https://github.com/RetchERez/Lodoss-War-Mega-CD-English/releases/tag/v1.1)**
+
+## New in v1.1
+- Items no longer disappear from the item list when an item with a long name comes before them, for example Leather Armor +1
+- Saves from v1.0 keep working
 
 ## What is in English
 - All story, town, shop, battle and menu text, in mixed case with a new proportional font
@@ -43,9 +47,9 @@ By Retch*
 | Track 01 | SHA-1 |
 |---|---|
 | Before patching | `b5dd848c6dec9b4b0e8353b89044a99ad730f94f` |
-| Japan | `a5714513bd1018721abf64b967d0b4a1e7b4648f` |
-| US | `596b1819a240655b0154508da3ea884b084fd182` |
-| Europe | `4c1390ec27f4fdfc6d8265cdab26cd54828bed55` |
+| Japan | `5e4ac505766f5cb64df962ce0b1bed013d13b71f` |
+| US | `ebf6e7f3a2a59a4ea61a2de4a2417166bfd322e4` |
+| Europe | `37c93e543ff56e748658934cb61c5b1352e5bacd` |
 
 ## Tested
 - Story from a new game to the credits, all 119 areas, the text windows, the movies, battles, arena fights, shops, saving and loading
@@ -53,7 +57,7 @@ By Retch*
 
 ## Not tested
 - A full playthrough by hand
-- Real hardware and flash carts
+- Real hardware and flash carts; one player has tried v1.0 on a MiSTer FPGA
 - The US and Europe versions with a real US or European BIOS
 
 The subtitles were made from the Japanese voices with speech recognition, so small mistakes are possible, and a few short shouts have no subtitle.
