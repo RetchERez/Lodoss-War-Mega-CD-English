@@ -1,6 +1,6 @@
 # Record of Lodoss War: English translation (Mega-CD)
 
-![Preview](screenshots/lodoss_war_english.gif)
+![Preview](screenshots/lodoss_war_english_2.gif)
 
 A full English translation of *Record of Lodoss War: Eiyuu Sensou* (Sega Mega-CD, Japan, G-6024, 1994), with subtitles for the voiced movies.
 
@@ -24,6 +24,15 @@ By Retch*
 
 ![Town map](screenshots/2_town_map.png) ![Shop](screenshots/6_shop.png)
 ![Battle](screenshots/4_battle_menu.png) ![Attack](screenshots/5_battle_attack.png)
+
+## More pictures
+
+![Second preview](screenshots/lodoss_war_english.gif)
+
+| <img src="screenshots/9_novis_map.png" width="256" alt="Novis"> | <img src="screenshots/10_market.png" width="256" alt="Market"> | <img src="screenshots/11_riara.png" width="256" alt="Talk"> |
+|---|---|---|
+| <img src="screenshots/12_battle_commands.png" width="256" alt="Battle commands"> | <img src="screenshots/13_graveyard.png" width="256" alt="Graveyard"> | <img src="screenshots/14_attack_target.png" width="256" alt="Attack target"> |
+| <img src="screenshots/15_attack.png" width="256" alt="Attack"> | <img src="screenshots/16_movie_parn.png" width="256" alt="Movie"> | <img src="screenshots/17_movie_deedlit.png" width="256" alt="Movie"> |
 
 ## How to patch
 1. Get a clean Japanese disc image as BIN/CUE with 14 tracks
